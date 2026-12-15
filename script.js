@@ -65,7 +65,14 @@ function mostrarItens() {
       conteudo.querySelector(".quantidade").textContent = `Quantidade: ${item.quantidade}`;
 
       const link = conteudo.querySelector(".botao-comprar");
-      if (item.link) link.href = item.link; else link.remove();
+      if (item.link) {
+        link.href = item.link;
+      } else {
+        const aviso = document.createElement("span");
+        aviso.className = "sem-link";
+        aviso.textContent = "Link em breve";
+        link.replaceWith(aviso);
+      }
 
       const check = conteudo.querySelector("input");
       check.checked = ok;

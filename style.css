@@ -101,6 +101,12 @@ h1 { margin: 8px 0; font-size: clamp(2rem, 5vw, 3rem); }
   padding: 10px; border-radius: 10px; font-weight: 600;
 }
 .botao-comprar:hover { background: #2f6799; }
+.sem-link {
+  flex: 1; text-align: center;
+  background: #eef2f6; color: var(--suave);
+  padding: 10px; border-radius: 10px; font-size: 0.9rem;
+}
+.foto img { background: #fff; object-fit: contain; padding: 12px; }
 .marcar {
   display: flex; align-items: center; gap: 6px;
   font-size: 0.85rem; color: var(--suave); cursor: pointer; white-space: nowrap;
