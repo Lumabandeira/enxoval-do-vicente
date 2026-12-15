@@ -10,6 +10,8 @@
 //   foto       -> link de uma imagem, ou uma foto da pasta "imagens"
 //                 (ex: "imagens/berco.jpg"). Deixe "" para usar o ícone.
 //   link       -> link da loja para comprar (deixe "" se ainda não tiver)
+//   outrasLojas -> (opcional) outras lojas, ex.:
+//                 [{ nome: "Drogasil", link: "https://..." }]
 //   icone      -> emoji mostrado quando não há foto
 // =====================================================================
 
@@ -134,6 +136,11 @@ const ITENS = [
     quantidade: 1,
     foto: "https://m.media-amazon.com/images/I/612dkvdEhHL._AC_SL1500_.jpg",
     link: "https://www.amazon.com.br/dp/B00I9UIRP8",
+    outrasLojas: [
+      { nome: "Bemol Farma", link: "https://www.bemol.com.br/tesoura%20chicco?_q=tesoura%20chicco&map=ft" },
+      { nome: "Pague Menos", link: "https://www.paguemenos.com.br/busca?termo=tesoura%20chicco" },
+      { nome: "Drogasil", link: "https://www.drogasil.com.br/search?w=tesoura%20chicco" },
+    ],
     icone: "✂️",
   },
   {

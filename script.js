@@ -74,6 +74,22 @@ function mostrarItens() {
         link.replaceWith(aviso);
       }
 
+      if (item.outrasLojas && item.outrasLojas.length) {
+        const outras = document.createElement("p");
+        outras.className = "outras-lojas";
+        outras.append("Também procure em: ");
+        item.outrasLojas.forEach((loja, i) => {
+          const a = document.createElement("a");
+          a.href = loja.link;
+          a.target = "_blank";
+          a.rel = "noopener";
+          a.textContent = loja.nome;
+          if (i) outras.append(" · ");
+          outras.append(a);
+        });
+        conteudo.querySelector(".acoes").before(outras);
+      }
+
       const check = conteudo.querySelector("input");
       check.checked = ok;
       check.onchange = () => {

@@ -101,6 +101,8 @@ h1 { margin: 8px 0; font-size: clamp(2rem, 5vw, 3rem); }
   padding: 10px; border-radius: 10px; font-weight: 600;
 }
 .botao-comprar:hover { background: #2f6799; }
+.outras-lojas { margin: 0; font-size: 0.85rem; color: var(--suave); }
+.outras-lojas a { color: var(--azul-escuro); font-weight: 600; }
 .sem-link {
   flex: 1; text-align: center;
   background: #eef2f6; color: var(--suave);
