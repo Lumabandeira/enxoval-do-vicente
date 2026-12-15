@@ -219,6 +219,17 @@ const ITENS = [
     link: "",
     icone: "🤱",
   },
+  // ---------- Do carrinho da Amazon ----------
+  {
+    nome: "Banheira Smile com suporte Safety 1st (Grey)",
+    categoria: "Banho",
+    descricao: "Banheira com suporte, na cor cinza.",
+    quantidade: 1,
+    foto: "https://m.media-amazon.com/images/I/41ALEqeZv7L._AC_SL1000_.jpg",
+    link: "https://www.amazon.com.br/dp/B09WG2D7DC",
+    icone: "🛁",
+  },
+
   // ---------- Do carrinho do Mercado Livre ----------
   {
     nome: "Rede de proteção para banheira Buba",
