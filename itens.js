@@ -54,6 +54,15 @@ const ITENS = [
     icone: "🍼",
   },
   {
+    nome: "Fralda Pampers Pants Ajuste Total P (26 un.)",
+    categoria: "Fraldas",
+    descricao: "Tamanho P (3 a 8 kg), fralda-calça. Pacote de 26 unidades.",
+    quantidade: "1 pacote",
+    foto: "https://http2.mlstatic.com/D_NQ_NP_2X_715512-MLA99923138015_112025-O.webp",
+    link: "https://www.mercadolivre.com.br/fralda-descartavel-pampers-pants-ajuste-total-p-26-unidades/p/MLB17336101",
+    icone: "🍼",
+  },
+  {
     nome: "Fralda Personal Baby Premium Protection RN/P (40 un.)",
     categoria: "Fraldas",
     descricao: "Para testar outra marca.",
