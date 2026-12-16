@@ -16,3 +16,9 @@ git add .
 git commit -m "Atualiza lista"
 git push
 ```
+
+## Preços
+
+- `precos.js` guarda o histórico de preços de cada item (pelo nome exato usado em `itens.js`).
+- Para registrar um preço novo, acrescente `{ data: "AAAA-MM-DD", valor: 00.00 }` na lista do item. Com 2 ou mais registros, o site desenha o gráfico.
+- Itens com link da Amazon mostram também o gráfico de 12 meses do [Keepa](https://keepa.com).

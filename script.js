@@ -9,6 +9,59 @@ function salvar() {
   localStorage.setItem(CHAVE, JSON.stringify([...comprados]));
 }
 
+const brl = (v) => v.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
+const dataBR = (d) => d.split("-").reverse().join("/");
+const qtd = (item) => parseInt(item.quantidade, 10) || 1;
+const historico = (item) => (typeof PRECOS !== "undefined" && PRECOS[item.nome]) || [];
+const precoAtual = (item) => { const h = historico(item); return h.length ? h[h.length - 1] : null; };
+const asin = (item) => ((item.link || "").match(/amazon\.com\.br\/dp\/(\w{10})/) || [])[1];
+const loja = (item) => /amazon/.test(item.link || "") ? "Amazon" : /mercadoli/.test(item.link || "") ? "Mercado Livre" : "";
+
+function graficoSVG(h) {
+  const W = 260, H = 90, P = 6;
+  const vals = h.map((p) => p.valor);
+  const min = Math.min(...vals), max = Math.max(...vals), faixa = max - min || 1;
+  const pts = h.map((p, i) => [
+    P + (i * (W - 2 * P)) / (h.length - 1),
+    H - P - ((p.valor - min) * (H - 2 * P)) / faixa,
+  ]);
+  const linha = pts.map((p) => p.join(",")).join(" ");
+  return `<svg viewBox="0 0 ${W} ${H}" class="grafico" role="img" aria-label="Histórico de preço">
+    <polyline points="${linha}" fill="none" stroke="#3d7bb6" stroke-width="2" />
+    ${pts.map((p) => `<circle cx="${p[0]}" cy="${p[1]}" r="3" fill="#3d7bb6" />`).join("")}
+  </svg>
+  <p class="nota">Mín. ${brl(min)} · Máx. ${brl(max)} · Média ${brl(vals.reduce((a, b) => a + b, 0) / vals.length)}</p>`;
+}
+
+function blocoPreco(item) {
+  const atual = precoAtual(item);
+  if (!atual) return null;
+  const box = document.createElement("div");
+  box.className = "preco";
+  const n = qtd(item);
+  box.innerHTML = `<span class="valor">${brl(atual.valor)}</span>
+    <span class="nota">em ${dataBR(atual.data)}${loja(item) ? " · " + loja(item) : ""}${n > 1 ? ` · ${n}× = <strong>${brl(atual.valor * n)}</strong>` : ""}</span>`;
+
+  const det = document.createElement("details");
+  det.innerHTML = "<summary>Ver histórico de preço</summary>";
+  const corpo = document.createElement("div");
+  const h = historico(item);
+  const a = asin(item);
+  if (a) {
+    corpo.innerHTML += `<img class="keepa" loading="lazy" alt="Histórico de preço de 1 ano na Amazon"
+      src="https://graph.keepa.com/pricehistory.png?asin=${a}&domain=com.br&range=365" />
+      <p class="nota">Últimos 12 meses na Amazon. Fonte: <a href="https://keepa.com/#!product/12-${a}" target="_blank" rel="noopener">Keepa</a></p>`;
+  }
+  if (h.length > 1) {
+    corpo.innerHTML += graficoSVG(h);
+  } else if (!a) {
+    corpo.innerHTML += `<p class="nota">Histórico começou em ${dataBR(h[0].data)}. Os próximos preços registrados vão formar o gráfico aqui.</p>`;
+  }
+  det.appendChild(corpo);
+  box.appendChild(det);
+  return box;
+}
+
 function criarFiltros() {
   const categorias = ["Todos", ...new Set(ITENS.map((i) => i.categoria))];
   filtros.innerHTML = "";
@@ -90,6 +143,9 @@ function mostrarItens() {
         conteudo.querySelector(".acoes").before(outras);
       }
 
+      const preco = blocoPreco(item);
+      if (preco) conteudo.querySelector(".quantidade").after(preco);
+
       const check = conteudo.querySelector("input");
       check.checked = ok;
       check.onchange = () => {
@@ -109,6 +165,16 @@ function atualizarProgresso() {
   const feitos = ITENS.filter((i) => comprados.has(i.nome)).length;
   document.getElementById("barra").style.width = `${total ? (feitos / total) * 100 : 0}%`;
   document.getElementById("progresso-texto").textContent = `${feitos} de ${total} itens garantidos`;
+
+  // Opções alternativas (nome começa com "Opção:") não entram na soma.
+  const somar = (lista) => lista
+    .filter((i) => !i.nome.startsWith("Opção:") && precoAtual(i))
+    .reduce((s, i) => s + precoAtual(i).valor * qtd(i), 0);
+  const principais = ITENS.filter((i) => !i.nome.startsWith("Opção:"));
+  const semPreco = principais.filter((i) => !precoAtual(i)).length;
+  document.getElementById("total").innerHTML =
+    `Total estimado: <strong>${brl(somar(ITENS))}</strong> · Falta gastar: <strong>${brl(somar(ITENS.filter((i) => !comprados.has(i.nome))))}</strong>` +
+    (semPreco ? `<br><span class="nota">${semPreco} itens ainda sem preço não entram na conta.</span>` : "");
 }
 
 criarFiltros();

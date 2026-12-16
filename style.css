@@ -115,3 +115,13 @@ h1 { margin: 8px 0; font-size: clamp(2rem, 5vw, 3rem); }
 }
 
 .rodape { text-align: center; color: var(--suave); font-size: 0.85rem; padding: 0 20px 40px; }
+
+#total { margin: 6px 0 0; font-size: 0.95rem; }
+.preco { display: flex; flex-direction: column; gap: 2px; }
+.preco .valor { font-size: 1.35rem; font-weight: 700; color: var(--texto); }
+.nota { font-size: 0.8rem; color: var(--suave); margin: 0; }
+.preco details { margin-top: 4px; }
+.preco summary { cursor: pointer; font-size: 0.85rem; color: var(--azul-escuro); font-weight: 600; }
+.preco details > div { margin-top: 8px; display: flex; flex-direction: column; gap: 6px; }
+.keepa { width: 100%; border: 1px solid var(--borda); border-radius: 8px; background: #fff; }
+.grafico { width: 100%; height: auto; background: #f6f9fc; border-radius: 8px; }
