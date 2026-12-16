@@ -218,15 +218,6 @@ const ITENS = [
     icone: "🌙",
   },
   {
-    nome: "Charutinho (swaddle)",
-    categoria: "Sono e quarto",
-    descricao: "Melhor que fazer com cueiro. O modelo seguro custa cento e poucos reais e é usado por uns 3 meses.",
-    quantidade: 1,
-    foto: "",
-    link: "",
-    icone: "👶",
-  },
-  {
     nome: "Almofada de amamentação",
     categoria: "Sono e quarto",
     descricao: "A Luana indica a dela (vale super a pena). Ela vai procurar onde comprou.",
