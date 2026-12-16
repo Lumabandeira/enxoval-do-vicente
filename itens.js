@@ -248,12 +248,12 @@ const ITENS = [
 
   // ---------- Do carrinho do Mercado Livre ----------
   {
-    nome: "Rede de proteção para banheira Buba",
+    nome: "Rede de segurança Buba Reducer para banheira",
     categoria: "Banho",
-    descricao: "Rede que apoia o bebê dentro da banheira. Cor rosa.",
+    descricao: "Rede que apoia o bebê dentro da banheira. Cor azul.",
     quantidade: 1,
-    foto: "https://http2.mlstatic.com/D_NQ_NP_2X_896192-MLA116104875284_092026-O.webp",
-    link: "https://www.mercadolivre.com.br/rede-de-protecao-para-banheira-buba-rosa/p/MLB28368344",
+    foto: "https://http2.mlstatic.com/D_NQ_NP_2X_602846-MLA80359034413_102024-O.webp",
+    link: "https://www.mercadolivre.com.br/buba-rede-de-seguranca-buba-reducer-para-banheiras-de-bebe-a-azul/p/MLB28821480",
     icone: "🛁",
   },
   {
