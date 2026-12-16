@@ -211,7 +211,7 @@ const ITENS = [
   {
     nome: "Saquinho de dormir (verão e inverno)",
     categoria: "Sono e quarto",
-    descricao: "A mamãe vai mandar fazer: um de verão e um de inverno (com forro, 100% algodão).",
+    descricao: "A tia Cléia vai mandar fazer: um de verão e um de inverno (com forro, 100% algodão).",
     quantidade: 2,
     foto: "",
     link: "",
