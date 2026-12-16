@@ -285,13 +285,13 @@ const ITENS = [
     icone: "👃",
   },
   {
-    nome: "Farmacinha (caixa organizadora de remédios)",
+    nome: "Cesto organizador bebê (fraldas, mamadeira e farmacinha)",
     categoria: "Saúde e cuidados",
-    descricao: "Gaveteiro para organizar os remédios e itens de cuidado.",
+    descricao: "Bolsa-cesto para organizar fraldas, mamadeira e remédios. Substitui a farmacinha de gavetas.",
     quantidade: 1,
-    foto: "https://http2.mlstatic.com/D_NQ_NP_2X_665799-MLB119491180170_112026-O.webp",
-    link: "https://www.mercadolivre.com.br/caixa-organizadora-gaveteiro-remedios-farmacinha-farmacia/up/MLBU3209490601",
-    icone: "💊",
+    foto: "https://http2.mlstatic.com/D_NQ_NP_2X_936288-MLB115386350495_072026-O.webp",
+    link: "https://www.mercadolivre.com.br/bolsa-cesto-organizador-bebe-fraldas-mamadeira-maternidade/up/MLBU4512481283",
+    icone: "🧺",
   },
   {
     nome: "Trocador para cômoda americano anatômico",

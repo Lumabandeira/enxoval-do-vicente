@@ -33,7 +33,7 @@ const PRECOS = {
   "Fralda Personal Baby Premium Protection RN/P (40 un.)": [{ data: "2026-12-15", valor: 59.38 }],
   "Rede de segurança Buba Reducer para banheira": [{ data: "2026-12-15", valor: 45.90 }],
   "Kit aspirador nasal manual Buba com seringa": [{ data: "2026-12-15", valor: 21.99 }],
-  "Farmacinha (caixa organizadora de remédios)": [{ data: "2026-12-15", valor: 110.00 }],
+  "Cesto organizador bebê (fraldas, mamadeira e farmacinha)": [{ data: "2026-12-15", valor: 37.90 }],
   "Trocador para cômoda americano anatômico": [{ data: "2026-12-15", valor: 139.00 }],
   "Sling canguru de vestir": [{ data: "2026-12-15", valor: 57.99 }],
 
