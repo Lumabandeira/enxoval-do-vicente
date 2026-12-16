@@ -143,6 +143,21 @@ function mostrarItens() {
         conteudo.querySelector(".acoes").before(outras);
       }
 
+      if (item.detalhes && item.detalhes.length) {
+        const det = document.createElement("details");
+        det.className = "detalhes";
+        const sum = document.createElement("summary");
+        sum.textContent = item.detalhesTitulo || "Mais detalhes";
+        const ul = document.createElement("ul");
+        item.detalhes.forEach((d) => {
+          const li = document.createElement("li");
+          li.textContent = d;
+          ul.appendChild(li);
+        });
+        det.append(sum, ul);
+        conteudo.querySelector(".quantidade").after(det);
+      }
+
       const preco = blocoPreco(item);
       if (preco) conteudo.querySelector(".quantidade").after(preco);
 
