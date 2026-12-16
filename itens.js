@@ -12,6 +12,7 @@
 //   link       -> link da loja para comprar (deixe "" se ainda não tiver)
 //   outrasLojas -> (opcional) outras lojas, ex.:
 //                 [{ nome: "Drogasil", link: "https://..." }]
+//   jaTenho    -> (opcional) true se já foi comprado; valorPago -> quanto custou
 //   icone      -> emoji mostrado quando não há foto
 // =====================================================================
 
@@ -198,6 +199,17 @@ const ITENS = [
     foto: "https://m.media-amazon.com/images/I/51XL7y6bquL._AC_SL1000_.jpg",
     link: "https://www.amazon.com.br/dp/B07BYWNSLY",
     icone: "🛏️",
+  },
+  {
+    nome: "Cômoda infantil 6 gavetas Tomi (Quater)",
+    categoria: "Sono e quarto",
+    descricao: "Linha Tomi, da Quater. Cinza com madeira.",
+    quantidade: 1,
+    foto: "imagens/comoda-tomi.webp",
+    link: "",
+    jaTenho: true,
+    valorPago: 1600,
+    icone: "🗄️",
   },
   {
     nome: "Mosquiteiro",

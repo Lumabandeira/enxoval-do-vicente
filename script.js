@@ -11,6 +11,7 @@ function salvar() {
 
 const brl = (v) => v.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
 const dataBR = (d) => d.split("-").reverse().join("/");
+const temItem = (item) => item.jaTenho || comprados.has(item.nome);
 const qtd = (item) => parseInt(item.quantidade, 10) || 1;
 const historico = (item) => (typeof PRECOS !== "undefined" && PRECOS[item.nome]) || [];
 const precoAtual = (item) => { const h = historico(item); return h.length ? h[h.length - 1] : null; };
@@ -34,6 +35,12 @@ function graficoSVG(h) {
 }
 
 function blocoPreco(item) {
+  if (item.valorPago) {
+    const pago = document.createElement("div");
+    pago.className = "preco";
+    pago.innerHTML = `<span class="valor">${brl(item.valorPago)}</span><span class="nota">valor pago</span>`;
+    return pago;
+  }
   const atual = precoAtual(item);
   if (!atual) return null;
   const box = document.createElement("div");
@@ -79,7 +86,7 @@ function mostrarItens() {
   ITENS
     .filter((i) => categoriaAtiva === "Todos" || i.categoria === categoriaAtiva)
     .forEach((item) => {
-      const ok = comprados.has(item.nome);
+      const ok = temItem(item);
       const card = document.createElement("article");
       card.className = "cartao" + (ok ? " comprado" : "");
 
@@ -123,7 +130,7 @@ function mostrarItens() {
       } else {
         const aviso = document.createElement("span");
         aviso.className = "sem-link";
-        aviso.textContent = "Link em breve";
+        aviso.textContent = item.jaTenho ? "Já comprado" : "Link em breve";
         link.replaceWith(aviso);
       }
 
@@ -180,6 +187,7 @@ function mostrarItens() {
 
       const check = conteudo.querySelector("input");
       check.checked = ok;
+      if (item.jaTenho) check.disabled = true;
       check.onchange = () => {
         check.checked ? comprados.add(item.nome) : comprados.delete(item.nome);
         salvar();
@@ -194,18 +202,18 @@ function mostrarItens() {
 
 function atualizarProgresso() {
   const total = ITENS.length;
-  const feitos = ITENS.filter((i) => comprados.has(i.nome)).length;
+  const feitos = ITENS.filter(temItem).length;
   document.getElementById("barra").style.width = `${total ? (feitos / total) * 100 : 0}%`;
   document.getElementById("progresso-texto").textContent = `${feitos} de ${total} itens garantidos`;
 
   // Opções alternativas (nome começa com "Opção:") não entram na soma.
   const somar = (lista) => lista
-    .filter((i) => !i.nome.startsWith("Opção:") && precoAtual(i))
-    .reduce((s, i) => s + precoAtual(i).valor * qtd(i), 0);
+    .filter((i) => !i.nome.startsWith("Opção:") && (i.valorPago || precoAtual(i)))
+    .reduce((s, i) => s + (i.valorPago || precoAtual(i).valor * qtd(i)), 0);
   const principais = ITENS.filter((i) => !i.nome.startsWith("Opção:"));
-  const semPreco = principais.filter((i) => !precoAtual(i)).length;
+  const semPreco = principais.filter((i) => !i.valorPago && !precoAtual(i)).length;
   document.getElementById("total").innerHTML =
-    `Total estimado: <strong>${brl(somar(ITENS))}</strong> · Falta gastar: <strong>${brl(somar(ITENS.filter((i) => !comprados.has(i.nome))))}</strong>` +
+    `Total estimado: <strong>${brl(somar(ITENS))}</strong> · Falta gastar: <strong>${brl(somar(ITENS.filter((i) => !temItem(i))))}</strong>` +
     (semPreco ? `<br><span class="nota">${semPreco} itens ainda sem preço não entram na conta.</span>` : "");
 }
 
