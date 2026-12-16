@@ -385,6 +385,15 @@ const ITENS = [
     icone: "🧷",
   },
   {
+    nome: "Fraldinha de boca estampada 35x35 (kit 10)",
+    categoria: "Fraldas",
+    descricao: "Paninho de boca 100% algodão, para limpar a boquinha e as golfadas e para a amamentação. Nota 4,2 (761 avaliações).",
+    quantidade: "1 kit",
+    foto: "https://http2.mlstatic.com/D_NQ_NP_2X_676693-MLB111271161891_052026-O.webp",
+    link: "https://produto.mercadolivre.com.br/MLB-4229378754-kit-10-pano-de-boca-fraldinha-luxo-estampada-35x35cm-comum-_JM",
+    icone: "🧻",
+  },
+  {
     nome: "Lençol com elástico para berço Side by Side (82x52x8)",
     categoria: "Sono e quarto",
     descricao: "Medida do berço Safety 1st Side by Side. Confira o colchão: o lençol precisa ficar bem justo. Um em uso, um lavando e um reserva.",

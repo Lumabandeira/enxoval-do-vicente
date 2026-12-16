@@ -46,5 +46,6 @@ const PRECOS = {
   "Meias Carter's (kit 6 pares)": [{ data: "2026-12-15", valor: 152.00 }],
   "Luvinhas Carter's 0-3 meses (kit 3)": [{ data: "2026-12-15", valor: 91.63 }],
   "Fralda de pano estampada (kit 5)": [{ data: "2026-12-15", valor: 49.99 }],
+  "Fraldinha de boca estampada 35x35 (kit 10)": [{ data: "2026-12-15", valor: 29.99 }],
   "Lençol com elástico para berço Side by Side (82x52x8)": [{ data: "2026-12-15", valor: 36.70 }],
 };
