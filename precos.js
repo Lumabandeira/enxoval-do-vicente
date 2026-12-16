@@ -36,4 +36,17 @@ const PRECOS = {
   "Farmacinha (caixa organizadora de remédios)": [{ data: "2026-12-15", valor: 110.00 }],
   "Trocador para cômoda americano anatômico": [{ data: "2026-12-15", valor: 139.00 }],
   "Sling canguru de vestir": [{ data: "2026-12-15", valor: 57.99 }],
+
+  // ---------- Roupinhas e cama (Mercado Livre, 15/12/2026) ----------
+  "Body manga curta Carter's (kit 5)": [{ data: "2026-12-15", valor: 164.99 }],
+  "Body manga longa Carter's (kit 4)": [{ data: "2026-12-15", valor: 179.69 }],
+  "Calça / mijão Carter's (kit 4)": [{ data: "2026-12-15", valor: 259.90 }],
+  "Macacão curto (romper) Carter's": [{ data: "2026-12-15", valor: 119.00 }],
+  "Macacão manga longa (pijama) Carter's": [{ data: "2026-12-15", valor: 149.90 }],
+  "Meias Carter's (kit 6 pares)": [{ data: "2026-12-15", valor: 152.00 }],
+  "Luvinhas Carter's 0-3 meses (kit 3)": [{ data: "2026-12-15", valor: 91.63 }],
+  "Touca Carter's 0-3 meses": [{ data: "2026-12-15", valor: 75.90 }],
+  "Casaquinho Carter's": [{ data: "2026-12-15", valor: 107.65 }],
+  "Fralda de pano estampada (kit 5)": [{ data: "2026-12-15", valor: 49.99 }],
+  "Lençol com elástico para berço Side by Side (82x52x8)": [{ data: "2026-12-15", valor: 36.70 }],
 };
