@@ -105,7 +105,7 @@ const ITENS = [
     categoria: "Banho",
     descricao: "Um potinho aberto comum (a Luana usava um de porcelana). Não precisa de reservatório especial.",
     quantidade: 1,
-    foto: "",
+    foto: "imagens/potinho-porcelana.png",
     link: "",
     icone: "🥣",
   },
