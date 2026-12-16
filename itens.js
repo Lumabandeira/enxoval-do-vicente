@@ -349,15 +349,6 @@ const ITENS = [
     icone: "🩳",
   },
   {
-    nome: "Macacão manga longa (pijama) Carter's",
-    categoria: "Roupinhas",
-    descricao: "Para dormir no ar-condicionado. Prefira algodão (fleece é quente demais). Sugestão: 2 RN + 3 P.",
-    quantidade: "5 unidades",
-    foto: "https://http2.mlstatic.com/D_NQ_NP_2X_929514-MLB119997225018_112026-O.webp",
-    link: "https://www.mercadolivre.com.br/macacao-carters-original-malhaalgodao-menino/up/MLBU5949742494",
-    icone: "🌙",
-  },
-  {
     nome: "Macacão vira-pé com zíper Amore (kit 3, RN)",
     categoria: "Roupinhas",
     descricao: "Kit com 3 macacões estampados sortidos (menino), 100% algodão, manga longa, zíper com protetor e pezinho fechado (vira-pé). Tamanho RN. Nota 4,8 com mais de 3.400 avaliações.",
