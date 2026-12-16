@@ -358,6 +358,15 @@ const ITENS = [
     icone: "🌙",
   },
   {
+    nome: "Macacão RN vira-mão e vira-pé com zíper",
+    categoria: "Roupinhas",
+    descricao: "Manga longa, suedine 100% algodão, zíper frontal com protetor. Punhos dobráveis fecham as mãozinhas e os pezinhos (dispensa luvinha). Tamanho RN (48 cm da gola ao pé). Nota 5,0.",
+    quantidade: "3 unidades",
+    foto: "https://http2.mlstatic.com/D_NQ_NP_2X_885958-MLB114734045963_072026-O.webp",
+    link: "https://produto.mercadolivre.com.br/MLB-4908808427-macaco-recem-nascido-longo-vira-pe-ziper-frontal-confortave-_JM",
+    icone: "👶",
+  },
+  {
     nome: "Meias Carter's (kit 6 pares)",
     categoria: "Roupinhas",
     descricao: "Para ambientes com ar-condicionado. Sugestão: cerca de 8 pares no total.",
