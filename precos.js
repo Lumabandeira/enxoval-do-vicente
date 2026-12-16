@@ -43,7 +43,7 @@ const PRECOS = {
   "Calça / mijão Carter's (kit 4)": [{ data: "2026-12-15", valor: 259.90 }],
   "Macacão curto (romper) Carter's": [{ data: "2026-12-15", valor: 119.00 }],
   "Macacão manga longa (pijama) Carter's": [{ data: "2026-12-15", valor: 149.90 }],
-  "Macacão RN vira-mão e vira-pé com zíper": [{ data: "2026-12-15", valor: 28.42 }],
+  "Macacão vira-pé com zíper Amore (kit 3, RN)": [{ data: "2026-12-15", valor: 72.50 }],
   "Meias Carter's (kit 6 pares)": [{ data: "2026-12-15", valor: 152.00 }],
   "Touca Carter's 0-3 meses": [{ data: "2026-12-15", valor: 75.90 }],
   "Casaquinho Carter's": [{ data: "2026-12-15", valor: 107.65 }],

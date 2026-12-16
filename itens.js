@@ -358,12 +358,12 @@ const ITENS = [
     icone: "🌙",
   },
   {
-    nome: "Macacão RN vira-mão e vira-pé com zíper",
+    nome: "Macacão vira-pé com zíper Amore (kit 3, RN)",
     categoria: "Roupinhas",
-    descricao: "Manga longa, suedine 100% algodão, zíper frontal com protetor. Punhos dobráveis fecham as mãozinhas e os pezinhos (dispensa luvinha). Tamanho RN (48 cm da gola ao pé). Nota 5,0.",
-    quantidade: "3 unidades",
-    foto: "https://http2.mlstatic.com/D_NQ_NP_2X_885958-MLB114734045963_072026-O.webp",
-    link: "https://produto.mercadolivre.com.br/MLB-4908808427-macaco-recem-nascido-longo-vira-pe-ziper-frontal-confortave-_JM",
+    descricao: "Kit com 3 macacões estampados sortidos (menino), 100% algodão, manga longa, zíper com protetor e pezinho fechado (vira-pé). Tamanho RN. Nota 4,8 com mais de 3.400 avaliações.",
+    quantidade: "1 kit",
+    foto: "https://http2.mlstatic.com/D_NQ_NP_2X_658009-MLB120424721424_112026-O.webp",
+    link: "https://produto.mercadolivre.com.br/MLB-2188118669-kit-3-macaco-infantil-vira-pe-beb-estampado-menino-menina-_JM?attributes=COLOR_SECONDARY_COLOR%3ATWVuaW5v%2CSIZE%3AUk4%3D",
     icone: "👶",
   },
   {
