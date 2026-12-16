@@ -127,3 +127,5 @@ h1 { margin: 8px 0; font-size: clamp(2rem, 5vw, 3rem); }
 .grafico { width: 100%; height: auto; background: #f6f9fc; border-radius: 8px; }
 .detalhes summary { cursor: pointer; font-size: 0.85rem; color: var(--azul-escuro); font-weight: 600; }
 .detalhes ul { margin: 8px 0 0; padding-left: 18px; font-size: 0.85rem; color: var(--texto); line-height: 1.5; }
+.galeria { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }
+.galeria img { width: 100%; border: 1px solid var(--borda); border-radius: 8px; display: block; }

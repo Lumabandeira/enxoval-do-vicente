@@ -216,6 +216,7 @@ const ITENS = [
     foto: "",
     link: "",
     detalhesTitulo: "Medidas para a costureira",
+    detalhesImagens: ["imagens/saquinho-medidas.png", "imagens/saquinho-instrucoes.png"],
     detalhes: [
       "Comprimento (ombro até a barra): 60 a 65 cm (até 6 meses: 70 cm)",
       "Largura no peito, peça deitada: 38 a 40 cm (até 6 meses: 42 cm)",

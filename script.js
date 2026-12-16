@@ -154,7 +154,24 @@ function mostrarItens() {
           li.textContent = d;
           ul.appendChild(li);
         });
-        det.append(sum, ul);
+        det.append(sum);
+        if (item.detalhesImagens) {
+          const galeria = document.createElement("div");
+          galeria.className = "galeria";
+          item.detalhesImagens.forEach((src) => {
+            const a = document.createElement("a");
+            a.href = src;
+            a.target = "_blank";
+            a.innerHTML = `<img src="${src}" alt="" loading="lazy" />`;
+            galeria.appendChild(a);
+          });
+          det.appendChild(galeria);
+          const dica = document.createElement("p");
+          dica.className = "nota";
+          dica.textContent = "Toque na imagem para abrir em tamanho grande e salvar.";
+          det.appendChild(dica);
+        }
+        det.append(ul);
         conteudo.querySelector(".quantidade").after(det);
       }
 
