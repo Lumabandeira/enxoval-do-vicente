@@ -45,6 +45,7 @@ const PRECOS = {
   "Macacão manga longa (pijama) Carter's": [{ data: "2026-12-15", valor: 149.90 }],
   "Macacão vira-pé com zíper Amore (kit 3, RN)": [{ data: "2026-12-15", valor: 72.50 }],
   "Meias Carter's (kit 6 pares)": [{ data: "2026-12-15", valor: 152.00 }],
+  "Luvinhas Carter's 0-3 meses (kit 3)": [{ data: "2026-12-15", valor: 91.63 }],
   "Touca Carter's 0-3 meses": [{ data: "2026-12-15", valor: 75.90 }],
   "Casaquinho Carter's": [{ data: "2026-12-15", valor: 107.65 }],
   "Fralda de pano estampada (kit 5)": [{ data: "2026-12-15", valor: 49.99 }],

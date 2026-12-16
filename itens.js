@@ -376,6 +376,15 @@ const ITENS = [
     icone: "🧦",
   },
   {
+    nome: "Luvinhas Carter's 0-3 meses (kit 3)",
+    categoria: "Roupinhas",
+    descricao: "Só nas primeiras semanas, para não se arranhar.",
+    quantidade: "1 kit",
+    foto: "https://http2.mlstatic.com/D_NQ_NP_2X_965654-MLB72460026039_102023-O.webp",
+    link: "https://produto.mercadolivre.com.br/MLB-4105265230-carters-kit-3-luvinhas-carters-para-bebs-0-3-meses-_JM",
+    icone: "🧤",
+  },
+  {
     nome: "Touca Carter's 0-3 meses",
     categoria: "Roupinhas",
     descricao: "Para a maternidade e depois do banho.",
