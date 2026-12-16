@@ -284,15 +284,6 @@ const ITENS = [
     icone: "🧷",
   },
   {
-    nome: "Travesseiro anti-refluxo (rampa)",
-    categoria: "Sono e quarto",
-    descricao: "Para berço ou carrinho. Vem com 2 fronhas.",
-    quantidade: 1,
-    foto: "https://http2.mlstatic.com/D_NQ_NP_2X_782598-MLB85705566879_062025-O.webp",
-    link: "https://www.mercadolivre.com.br/bebe-travesseiro-anti-refluxo-rampa-berco-carrinho-2-fronhas/up/MLBU3192280828",
-    icone: "😴",
-  },
-  {
     nome: "Sling canguru de vestir",
     categoria: "Passeio",
     descricao: "Para recém-nascido, ajustável, cor cinza.",
