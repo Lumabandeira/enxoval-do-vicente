@@ -380,7 +380,7 @@ const ITENS = [
     categoria: "Fraldas",
     descricao: "100% algodão. Para golfadas, ombro, colo e trocador. Sugestão: 12 a 15 unidades.",
     quantidade: "3 kits",
-    foto: "https://http2.mlstatic.com/D_NQ_NP_2X_702181-MLB88938927440_082025-O.webp",
+    foto: "imagens/fralda-pano-estampada.png",
     link: "https://produto.mercadolivre.com.br/MLB-1434456663-fralda-de-pano-estampada-comum-100-algodo-kit-com-5-_JM",
     icone: "🧷",
   },
