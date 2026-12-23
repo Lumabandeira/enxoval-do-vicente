@@ -423,13 +423,12 @@ const ITENS = [
     icone: "🧺",
   },
   {
-    nome: "Cesto de lixo para fraldas (ursinho, com pedal)",
+    nome: "Lixeira antiodor para fraldas Maxi Baby (10 L)",
     categoria: "Fraldas",
-    descricao: "6,5 litros, com tampa e pedal, para abrir sem usar as mãos. É uma lixeira comum: não tem sistema antiodor. O modelo antiodor novo custa mais (R$ 111,80 em 23/12/2026).",
+    descricao: "Tampa giratória que veda o cheiro. Usa saco de lixo comum, não precisa de refil especial.",
     quantidade: 1,
-    foto: "https://http2.mlstatic.com/D_NQ_NP_2X_688734-MLA118115917873_092026-O.webp",
-    link: "https://www.mercadolivre.com.br/lixeira-c-pedal-ursinho-caramelo-65-l-quarto-bebe-infantil-bege/p/MLB79754359",
-    outrasLojas: [{ nome: "Lixeira antiodor Maxi Baby 10 L", link: "https://www.mercadolivre.com.br/lixeira-magica-antiodor-para-descarte-fraldas-10l-maxi-baby/up/MLBU1733148609" }],
+    foto: "https://http2.mlstatic.com/D_NQ_NP_2X_659152-MLB74481896934_022024-O.webp",
+    link: "https://www.mercadolivre.com.br/lixeira-magica-antiodor-para-descarte-fraldas-10l-maxi-baby/up/MLBU1733148609",
     icone: "🗑️",
   },
   {
@@ -467,6 +466,15 @@ const ITENS = [
     foto: "https://http2.mlstatic.com/D_NQ_NP_2X_960698-MLA104006654331_012026-O.webp",
     link: "https://www.mercadolivre.com.br/absorventes-para-seios-cremer-absorvente-para-seios-90-unidades/p/MLB63955125",
     icone: "🤍",
+  },
+  {
+    nome: "Cadeirinha para carro Eternity 360º Maxi Baby (0 a 36 kg)",
+    categoria: "Passeio",
+    descricao: "Do nascimento até 36 kg, com almofada redutora para recém-nascido. Gira 360º. Até 13 kg, vai no banco de trás, virada para trás, presa com Isofix e top tether: confira se o carro tem esses encaixes. Registro Inmetro 008480/2024.",
+    quantidade: 1,
+    foto: "https://http2.mlstatic.com/D_NQ_NP_2X_894069-MLB117805179267_092026-O.webp",
+    link: "https://produto.mercadolivre.com.br/MLB-5153334980-cadeira-de-carro-infantil-0-a-36kg-eternity-360-maxi-baby-_JM",
+    icone: "🚗",
   },
   // ---------- Lista da doula Celeste (sem preços, de propósito) ----------
   {
