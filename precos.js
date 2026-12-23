@@ -48,4 +48,5 @@ const PRECOS = {
   "Fralda de pano estampada (kit 5)": [{ data: "2026-12-15", valor: 49.99 }],
   "Fraldinha de boca estampada 35x35 (kit 10)": [{ data: "2026-12-15", valor: 29.99 }],
   "Lençol com elástico para berço Side by Side (82x52x8)": [{ data: "2026-12-15", valor: 36.70 }],
+  "Poltrona de amamentação giratória com balanço e puff": [{ data: "2026-12-15", valor: 1507.21 }, { data: "2026-12-23", valor: 1437.90 }],
 };

@@ -402,4 +402,13 @@ const ITENS = [
     link: "https://www.mercadolivre.com.br/lencol-para-berco-safety-1st-side-by-side-82x52x8-1-peca/up/MLBU1977748853",
     icone: "🛏️",
   },
+  {
+    nome: "Poltrona de amamentação giratória com balanço e puff",
+    categoria: "Sono e quarto",
+    descricao: "Gira e balança. Em veludo, com puff para os pés e almofada de apoio para amamentar. Assento a 45 cm do chão, braço a 70 cm e puff com 40 cm. Mede 73 cm de largura, 100 cm de profundidade e 105 cm de altura. Tem 9 cores (a da foto é a rosa).",
+    quantidade: 1,
+    foto: "https://http2.mlstatic.com/D_NQ_NP_2X_660073-MLB116860254061_082026-O.webp",
+    link: "https://www.mercadolivre.com.br/cadeira-poltrona-amamentacao-de-balanco-giratoria-com-puff/up/MLBU5004241268",
+    icone: "🪑",
+  },
 ];
