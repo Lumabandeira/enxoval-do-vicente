@@ -122,11 +122,13 @@ function mostrarItens() {
       conteudo.querySelector(".categoria").textContent = item.categoria;
       conteudo.querySelector("h2").textContent = item.nome;
       conteudo.querySelector(".descricao").textContent = item.descricao;
-      conteudo.querySelector(".quantidade").textContent = `Quantidade: ${item.quantidade}`;
+      conteudo.querySelector(".quantidade").textContent = item.quantidade ? `Quantidade: ${item.quantidade}` : "";
 
       const link = conteudo.querySelector(".botao-comprar");
       if (item.link) {
         link.href = item.link;
+      } else if (item.semPreco) {
+        link.remove();
       } else {
         const aviso = document.createElement("span");
         aviso.className = "sem-link";
@@ -211,7 +213,7 @@ function atualizarProgresso() {
     .filter((i) => !i.nome.startsWith("Opção:") && (i.valorPago || precoAtual(i)))
     .reduce((s, i) => s + (i.valorPago || precoAtual(i).valor * qtd(i)), 0);
   const principais = ITENS.filter((i) => !i.nome.startsWith("Opção:"));
-  const semPreco = principais.filter((i) => !i.valorPago && !precoAtual(i)).length;
+  const semPreco = principais.filter((i) => !i.semPreco && !i.valorPago && !precoAtual(i)).length;
   document.getElementById("total").innerHTML =
     `Total estimado: <strong>${brl(somar(ITENS))}</strong> · Falta gastar: <strong>${brl(somar(ITENS.filter((i) => !temItem(i))))}</strong>` +
     (semPreco ? `<br><span class="nota">${semPreco} itens ainda sem preço não entram na conta.</span>` : "");

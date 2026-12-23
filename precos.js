@@ -49,4 +49,11 @@ const PRECOS = {
   "Fraldinha de boca estampada 35x35 (kit 10)": [{ data: "2026-12-15", valor: 29.99 }],
   "Lençol com elástico para berço Side by Side (82x52x8)": [{ data: "2026-12-15", valor: 36.70 }],
   "Poltrona de amamentação giratória com balanço e puff": [{ data: "2026-12-15", valor: 1507.21 }, { data: "2026-12-23", valor: 1437.90 }],
+  // ---------- Pedidos de 23/12/2026 (Mercado Livre) ----------
+  "Cesto de roupa suja infantil": [{ data: "2026-12-23", valor: 42.90 }],
+  "Cesto de lixo para fraldas (ursinho, com pedal)": [{ data: "2026-12-23", valor: 46.99 }],
+  "Aparelho de ruído branco": [{ data: "2026-12-23", valor: 74.90 }],
+  "Camisola de amamentação com robe": [{ data: "2026-12-23", valor: 75.99 }],
+  "Sutiã de amamentação (kit 3)": [{ data: "2026-12-23", valor: 96.03 }],
+  "Absorvente para seios Cremer (90 un.)": [{ data: "2026-12-23", valor: 51.39 }],
 };
